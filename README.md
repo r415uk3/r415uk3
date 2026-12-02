@@ -1,12 +1,8 @@
 <p align="center">
-  <img src="assets/banner.gif" width="100%" alt="">
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-    <img src="assets/header-dark.svg" width="100%" alt="raisuke — 1000 - 7 = 993... 986...">
+    <img src="assets/header-dark.svg" width="100%" alt="raisuke — build, ship, repeat.">
   </picture>
 </p>
 
@@ -42,7 +38,19 @@ On the side I build interesting apps, tools and projects. <img src="assets/now.s
     </td>
     <td width="50%" valign="top">
       <b>sandyq</b> <img src="assets/wip.svg" height="22" align="absmiddle" alt="wip"><br>
-      <sub>— something new. coming soon.</sub>
+      <sub>In progress.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/r415uk3/glasskey"><b>Glasskey</b></a><br>
+      <sub>Offline Android keyboard with an iOS-style layout, built on HeliBoard.</sub><br>
+      <sub><code>kotlin</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/r415uk3/kbtu-flutter-2026-project"><b>Users</b></a><br>
+      <sub>Flutter REST client: provider, offline cache, secure token storage, tests, signed release APK.</sub><br>
+      <sub><code>flutter</code> <code>dart</code></sub>
     </td>
   </tr>
 </table>
@@ -54,7 +62,3 @@ On the side I build interesting apps, tools and projects. <img src="assets/now.s
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/r415uk3/r415uk3/output/snake.svg">
   <img src="https://raw.githubusercontent.com/r415uk3/r415uk3/output/snake-dark.svg" width="100%" alt="contribution snake">
 </picture>
-
-<br>
-
-<p align="center"><sub><i>«I'm not the protagonist of a novel or anything...» — Kaneki Ken</i></sub></p>
